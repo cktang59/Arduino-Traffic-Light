@@ -11,7 +11,7 @@ A simple Arduino project that simulates a traffic light using LEDs.
 
 ## Hardware Setup
 
-![Hardware Setup](setup.jpg)
+![Hardware Setup](setup.jpeg)
 
 ## How to Run
 1. Connect the circuit.
